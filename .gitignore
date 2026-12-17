@@ -3,3 +3,6 @@
 *.lck
 ~*
 \#auto_saved_files#
+
+*.kicad_sch-bak
+*.FCStd1

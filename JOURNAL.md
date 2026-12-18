@@ -3,7 +3,7 @@ title: "ESP32 4WD Rover"
 github: "https://github.com/shadowinfinity007/ESP32-4WD-Rover"
 description: "Im building a bluetooth controlled 4 wheel drive car using an ESP32 and a custom PCB using KiCAD.\nThis is my first hardware project and i want to gain practical experience in electronics."
 created_at: "2026-12-16"
-total_time: "8h 18m"
+total_time: "13h 6m"
 ---
 
 # December 16, 2026: Made the initial Schematic design
@@ -39,3 +39,24 @@ idk what will i do tomrw im just soo tired also ive started today's session at 4
 ![](https://fabricate.hackclub-assets.com/0e87e88245fde265e66667f706b867428267c36a53355c200c572a62900b1583/image-png/schematic.png)
 
 **Total time spent: 5h 18m**
+
+# December 18, 2026: biggest day so far...
+<!-- fabricate:entry 6783 -->
+
+from 139 errors to 0 ive been watching PCB editor tutorial all day until i started my work at 5:30pm,it was a hell lot of a new exprerience cause of the routing to copper are placing components first i added 80*60 mm PCB and arranged all the elements brfore that i give footprints to all of the elements i configured different trace widths for battery power, motors, logic signals and USB communication i then routed the power protection circuit both DRV8833 motor drivers.one of the biggest challenges was resolving clearence violation to its ground pack i managed to solve all of then and im proud of myself i also added ground planes on both copper layers and resolved several routing conflicts mostly thermal reliefs
+-I used chatgpt only for debugging
+-48 components placed in the PCB
+-100% routing completed
+-0 DRC warning
+![](https://fabricate.hackclub-assets.com/f4b85f76ba7b09abb4f15dcc132395bdf1a6c21bfa98e8698bf9bc6f2f17d326/image-png/Screenshot%202026-12-18%20184012.png)
+
+![](https://fabricate.hackclub-assets.com/0e7db9d26332f9bb4a424d521f5f812d02220e061e95a3bce77a60b9552e6ee4/image-png/Screenshot%202026-12-18%20191610.png)
+![](https://fabricate.hackclub-assets.com/d3027c2ad5ab38dcc2e9773cd079307c85d979af77e07a7c25c5cc50b600af14/image-png/Screenshot%202026-12-18%20192144.png)
+![](https://fabricate.hackclub-assets.com/d4ddcb572ca0b934844c6c0cc9b7862133100717081aa49acb7da7dbf79520fa/image-png/Screenshot%202026-12-18%20202847.png)
+![](https://fabricate.hackclub-assets.com/e9ac5a6725b3265b1eafca25b59709d011b24ed21373a3f306a5b54cf5800e74/image-png/Screenshot%202026-12-18%20221642.png)
+![](https://fabricate.hackclub-assets.com/7f878c756390133944aca04621e10f0f36000929f37aa65d0d1fbf5c4b5aa46d/image-webp/image%2820261218-131155%29.webp)
+
+
+biggest days so far also soo much work comming in the next few days.
+
+**Total time spent: 4h 48m**

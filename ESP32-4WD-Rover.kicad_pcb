@@ -9454,8 +9454,8 @@
 			(uuid "3292e4ed-94be-4a97-b740-4ae7e4dab9e0")
 		)
 		(pad "A1" smd roundrect
-			(at -3.2 -3.68 90)
-			(size 0.6 1.15)
+			(at -3.2 -3.715 90)
+			(size 0.6 1.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
@@ -9524,8 +9524,8 @@
 			(uuid "4a40ac95-8b2f-48f4-8029-45e032285813")
 		)
 		(pad "A12" smd roundrect
-			(at 3.2 -3.68 90)
-			(size 0.6 1.15)
+			(at 3.2 -3.715 90)
+			(size 0.6 1.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
@@ -9534,8 +9534,8 @@
 			(uuid "5cfd86e1-ca90-4e30-84ed-bdbc384889ac")
 		)
 		(pad "B1" smd roundrect
-			(at 3.2 -3.68 90)
-			(size 0.6 1.15)
+			(at 3.2 -3.715 90)
+			(size 0.6 1.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
@@ -9604,8 +9604,8 @@
 			(uuid "bbf6ae80-0f1b-42bd-87f9-db96792fa2eb")
 		)
 		(pad "B12" smd roundrect
-			(at -3.2 -3.68 90)
-			(size 0.6 1.15)
+			(at -3.2 -3.715 90)
+			(size 0.6 1.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")

@@ -55,6 +55,44 @@ void move(int l,int r){
 int spd=120;
 int left=0;
 int right=0;
+int curL=0;
+int curR=0;
+const int steps=5;
+const int intervel=20;
+unsigned long lastRamp=0;
+unsigned long zeroL=0;
+unsigned long zeroR=0;
+const int waitTime=100;
+int ramp(int cur,int target){
+    if(cur<target){
+        return min(cur+steps,target);
+    }
+    else if(cur>target){
+        return max(cur-steps,target);
+    }
+    return cur;
+}
+int safeRamp(int cur,int target,unsigned long &zero){
+    if((cur>0 && target<0)||(cur<0 && target>0)){
+        target=0;
+    }
+    if(cur==0 && millis()-zero<waitTime){
+        return 0;
+    }
+    int next=ramp(cur,target);
+    if(cur!=0 && next==0){
+        zero=millis();
+    }
+    return next;
+}
+void updateRamp(){
+    unsigned long now=millis();
+    if(now-lastRamp>=intervel){
+        lastRamp=now;
+        curL=safeRamp(curL,left,zeroL);
+        curR=safeRamp(curR,right,zeroR);
+    }
+}
 void control(char cmd){
     switch(cmd){
         case 'F':

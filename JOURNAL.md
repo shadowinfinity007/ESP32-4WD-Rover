@@ -3,7 +3,7 @@ title: "ESP32 4WD Rover"
 github: "https://github.com/shadowinfinity007/ESP32-4WD-Rover"
 description: "Im building a bluetooth controlled 4 wheel drive car using an ESP32 and a custom PCB using KiCAD.\nThis is my first hardware project and i want to gain practical experience in electronics."
 created_at: "2026-12-16"
-total_time: "22h 30m"
+total_time: "25h 42m"
 ---
 
 # December 16, 2026: Made the initial Schematic design
@@ -104,3 +104,18 @@ ive talked with theduckoverlord is slack he suggested organizing my repo so i di
 ![](https://fabricate.hackclub-assets.com/7924e32796d1883e9c85ebd1c59d1f924138647ed87fdccb8c29d0f4b100902a/image-png/Screenshot%202026-12-19%20194315.png)
 
 **Total time spent: 6h 48m**
+
+# December 20, 2026: Last journal....
+<!-- fabricate:entry 6945 -->
+
+today i worked and learned a lot of things ive benn grinding since the morning since the last journal ive worked of finding components and honsestly i took for ever and even if i find merchants they wont accepts international cards so i took alternative options,for this project after hours of research i finally found all the compenent needed merchants are:
+1. DigiKey
+2. Sharvi Electronics
+3. RoboticsDNA
+4. IKEA India
+5. JLCPCB / JLC3DP
+its 21st of december i havent slept yesterday
+ alsoo im soo tired rn so bye
+![](https://fabricate.hackclub-assets.com/90e24e4cf1e7fb75922088488dc8229c735fbd6886a6608ec0eff996cc0fa59c/image-png/Screenshot%20from%202026-12-20%2000-19-05.png)
+
+**Total time spent: 3h 12m**

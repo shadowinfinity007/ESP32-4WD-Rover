@@ -83,6 +83,30 @@ designed using FreeCAD.
 
 ![Exploded View](docs/images/Exploded-Final.png)
 
+## Assembly & Replication Instructions
+
+1) first 3d print the chassis battery tray and retainers
+   from the mechanical/STL folder
+
+2) use the Gerber files from the manufacturing folder
+   to get the pcb manufactured
+
+3) solder all the Components onto the pcb by following
+   the schematic and BOM
+
+4) connect the four motors battery and power switch
+   as shown in the wiring guide
+
+5) open the firmware folder in PlatformIO and upload
+   the code to the esp32
+
+6) check the power supply and motor connections
+   before testing the Bluetooth controls
+
+[Wiring Guide](docs/WIRING.md)
+
+these are the planned assembly steps and i havent
+physically built or tested the rover yet
 
 - [Bill of Materials](BOM.csv) — Component list,
   quantities, pricing and purchase links.

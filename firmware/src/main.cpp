@@ -1,5 +1,6 @@
 #include<Arduino.h>
-
+#include<BluetoothSerial.h>
+BluetoothSerial bt;
 const int f11=25,f12=26;
 const int fr1=27,fr2=33;
 const int r11=18,r12=19;
@@ -51,12 +52,49 @@ void move(int l,int r){
     drive(2,3,r);
     drive(6,7,r);
 }
+int spd=120;
+int left=0;
+int right=0;
+void control(char cmd){
+    switch(cmd){
+        case 'F':
+        left=spd;
+        right=spd;
+        break;
+        case 'B':
+        left=-spd;
+        right=-spd;
+        break;
+        case 'L':
+        left=-spd;
+        right=spd;
+        break;
+        case 'R':
+        left=spd;
+        right=-spd;
+        break;
+        case 'S':
+        left=0;
+        right=0;
+        break;
+    }
+}
 void setup(){
+ 
     initPins();
     initPwm();
     Serial.begin(115200);
+    if(bt.begin("ESP32 Rover")){
     Serial.println("ESP32 Rover Ready");
 }
+else{
+    Serial.println("Bluetooth Failed");
+}
+}
 void loop(){
-    delay(1000);
+    if(bt.available()){
+        char cmd=bt.read();
+        control(cmd);
+        Serial.println(cmd);
+    }
 }

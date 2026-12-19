@@ -6,3 +6,7 @@
 
 *.kicad_sch-bak
 *.FCStd1
+
+# Firmware build files
+firmware/.pio/
+firmware/.vscode/

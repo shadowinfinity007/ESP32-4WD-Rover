@@ -1,0 +1,44 @@
+﻿Supplier,Cart line,Part / SKU / brand,Description,Cart quantity,Unit INR,Line INR,Review,Supplier URL
+DigiKey,1,DRV8833PWPR,Dual motor driver HTSSOP-16,2,357.40,714.80,,https://www.digikey.in/en/products?keywords=DRV8833PWPR
+DigiKey,2,AP7361C-33E-13,3.3 V 1 A regulator,1,50.52,50.52,,https://www.digikey.in/en/products?keywords=AP7361C-33E-13
+DigiKey,3,TXU0202DCUR,Level translator,1,117.89,117.89,,https://www.digikey.in/en/products?keywords=TXU0202DCUR
+DigiKey,4,AP2112K-3.3TRG1,3.3 V 600 mA regulator,1,27.13,27.13,,https://www.digikey.in/en/products?keywords=AP2112K-3.3TRG1
+DigiKey,5,USBLC6-2SC6,USB ESD protection,1,53.33,53.33,,https://www.digikey.in/en/products?keywords=USBLC6-2SC6
+DigiKey,6,SS34-E3/57T,Schottky diode 40 V 3 A SMC,1,95.43,95.43,,https://www.digikey.in/en/products?keywords=SS34-E3%2F57T
+DigiKey,7,B2P-VH,JST VH 2-pin header,1,14.97,14.97,,https://www.digikey.in/en/products?keywords=B2P-VH
+DigiKey,8,1715721,Phoenix 2-pin terminal block 5.08 mm,5,108.53,542.65,,https://www.digikey.in/en/products?keywords=1715721
+DigiKey,9,USB4105-GF-A,USB-C receptacle 16-pin,1,74.85,74.85,,https://www.digikey.in/en/products?keywords=USB4105-GF-A
+DigiKey,10,B3F-1000,Tactile switch,2,32.75,65.50,,https://www.digikey.in/en/products?keywords=B3F-1000
+DigiKey,11,CRM0805-FX-1002ELF,10 kΩ resistor 0805,10,3.836,38.36,,https://www.digikey.in/en/products?keywords=CRM0805-FX-1002ELF
+DigiKey,12,AC0805FR-075K1L,5.1 kΩ resistor 0805,2,9.36,18.72,,https://www.digikey.in/en/products?keywords=AC0805FR-075K1L
+DigiKey,13,MFLA2512R2700FC,0.27 Ω resistor 1 W 2512,4,62.68,250.72,,https://www.digikey.in/en/products?keywords=MFLA2512R2700FC
+DigiKey,14,CL32B106KAJNNNE,10 µF 25 V X7R 1210,4,43.04,172.16,,https://www.digikey.in/en/products?keywords=CL32B106KAJNNNE
+DigiKey,15,MT21B104K500CT,100 nF 50 V X7R 0805,10,4.117,41.17,,https://www.digikey.in/en/products?keywords=MT21B104K500CT
+DigiKey,16,CC0805KRX7R9BB103,10 nF 50 V X7R 0805,2,13.10,26.20,,https://www.digikey.in/en/products?keywords=CC0805KRX7R9BB103
+DigiKey,17,CL21B225KAFNNNE,2.2 µF 25 V X7R 0805,2,14.03,28.06,,https://www.digikey.in/en/products?keywords=CL21B225KAFNNNE
+DigiKey,18,UHE1C471MPD,470 µF 16 V radial electrolytic,1,70.17,70.17,,https://www.digikey.in/en/products?keywords=UHE1C471MPD
+DigiKey,19,CL32B226KOJNNNE,22 µF 16 V X7R 1210,1,59.88,59.88,,https://www.digikey.in/en/products?keywords=CL32B226KOJNNNE
+DigiKey,20,SI4435DDY-T1-GE3,P-channel MOSFET SO-8,1,113.21,113.21,Check substitution,https://www.digikey.in/en/products?keywords=SI4435DDY-T1-GE3
+DigiKey,21,CL21B105KOFNNWE,1 µF 16 V X7R 0805,3,10.29,30.87,Inferred • verify row 21,https://www.digikey.in/en/products?keywords=CL21B105KOFNNWE
+DigiKey,22,VHR-2N,JST VH 2-pin housing,1,9.36,9.36,,https://www.digikey.in/en/products?keywords=VHR-2N
+DigiKey,23,SVH-21T-1.1,JST VH crimp contacts 18–22 AWG,3,9.36,28.08,,https://www.digikey.in/en/products?keywords=SVH-21T-1.1
+DigiKey,24,5558,Cole Hersee SPST toggle 10 A 12 V,1,1448.30,1448.30,,https://www.digikey.in/en/products?keywords=F8868-ND
+DigiKey,25,0297003.WXNV,3 A MINI blade fuse,1,37.42,37.42,,https://www.digikey.in/en/products?keywords=0297003.WXNV
+DigiKey,26,0468003.NR,3 A slow-blow PCB fuse 1206,1,169.34,169.34,Verify against NRHF,https://www.digikey.in/en/products?keywords=0468003.NR
+DigiKey,27,2194,Keystone 4 AA holder,1,596.91,596.91,Choose one holder,https://www.digikey.in/en/products?keywords=36-2194-ND
+Sharvi Electronics,1,ST2103SD1574,CH340C USB to serial SOP-16,1,59.12,59.12,,https://sharvielectronics.com/?s=ST2103SD1574&post_type=product
+Sharvi Electronics,2,ST2103SD2370,ESP32-WROOM-32D 4 MB,1,375.24,375.24,,https://sharvielectronics.com/?s=ST2103SD2370&post_type=product
+Sharvi Electronics,3,ST2101RO0164,N20 6 V 100 RPM gear motor,4,369.00,1476.00,,https://sharvielectronics.com/?s=ST2101RO0164&post_type=product
+Sharvi Electronics,4,ST2101RO0200,34 mm N20 rubber wheel,4,52.36,209.44,,https://sharvielectronics.com/?s=ST2101RO0200&post_type=product
+Sharvi Electronics,5,ST2001BY0011,Black 4 AA holder,1,38.00,38.00,Choose one holder,https://sharvielectronics.com/?s=ST2001BY0011&post_type=product
+Sharvi Electronics,6,ST2101RO0301,Black N20 mounting bracket,4,37.98,151.92,,https://sharvielectronics.com/?s=ST2101RO0301&post_type=product
+Sharvi Electronics,7,ST2006CO0070,M3 stainless steel hex nut,8,3.21,25.68,,https://sharvielectronics.com/?s=ST2006CO0070&post_type=product
+RoboticsDNA,1,—,18 AWG red silicone wire 1 m,1,30.98,30.98,,https://roboticsdna.in/product/18-awg-high-quality-ultra-flexible-silicone-wire-1meter-red/
+RoboticsDNA,2,—,18 AWG black silicone wire 1 m,1,38.98,38.98,,https://roboticsdna.in/product/18-awg-high-quality-ultra-flexible-silicone-wire-1meter-black/
+RoboticsDNA,3,—,22 AWG black silicone wire 1 m,2,15.25,30.51,,https://roboticsdna.in/product/22-awg-high-quality-ultra-flexible-silicone-wire-1meter-black/
+RoboticsDNA,4,WOER,3 mm black heat shrink 1 m,1,7.63,7.63,,https://roboticsdna.in/product/heat-shrinkable-sleeve-3-mm-black-woer-3-meter-industrial-grade/
+RoboticsDNA,5,WOER,6 mm red heat shrink 1 m,1,18.64,18.64,,https://roboticsdna.in/product/heat-shrink-sleeve-6mm-red-2-meter-woer-hst/
+RoboticsDNA,6,KSS,"150 mm cable ties, pack of 5",2,21.19,42.37,,https://roboticsdna.in/product/kss-nylon-cable-ties-150mm-w-5-pieces/
+RoboticsDNA,7,—,18 AWG inline MINI fuse holder 11 mm,1,35.59,35.59,,https://roboticsdna.in/product/18awg-20a-waterproof-power-socket-11mm-small-blade-type-inline-fuse-holder/
+IKEA,1,705.065.29,"LADDA AA 1.2 V 2450 mAh, pack of 4",1,899.00,899.00,,https://www.ikea.com/in/en/p/stenkol-ladda-battery-charger-and-4-batteries-s89419650/
+IKEA,2,005.064.48,STENKOL battery charger,1,600.00,600.00,,https://www.ikea.com/in/en/p/stenkol-ladda-battery-charger-and-4-batteries-s89419650/

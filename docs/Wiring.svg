@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+<rect width="1000" height="700" rx="20" fill="#101827"/>
+<g font-family="Arial,sans-serif" fill="#f1f5f9" text-anchor="middle">
+<text x="500" y="42" font-size="26" font-weight="bold">ESP32 4WD Rover</text>
+<text x="500" y="68" font-size="15" fill="#94a3b8">External Wiring Diagram</text>
+
+<rect x="380" y="90" width="240" height="70" rx="10" fill="#334155"/>
+<text x="500" y="120" font-size="18">4 × AA NiMH Battery</text>
+<text x="500" y="143" font-size="14">4.8V nominal</text>
+
+<path d="M450 160 V240" stroke="#ef4444" stroke-width="4"/>
+<path d="M550 160 V240" stroke="#94a3b8" stroke-width="4"/>
+<text x="435" y="190" fill="#ef4444">+</text>
+<text x="565" y="190">−</text>
+
+<rect x="300" y="220" width="400" height="390" rx="15" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+<text x="500" y="270" font-size="16">J1 — Battery input</text>
+<rect x="400" y="290" width="200" height="60" rx="8" fill="#1e293b"/>
+<text x="500" y="325" font-size="20">ESP32-WROOM-32D</text>
+
+<rect x="400" y="390" width="200" height="55" rx="8" fill="#1e293b"/>
+<text x="500" y="423" font-size="17">U1 — DRV8833</text>
+<rect x="400" y="490" width="200" height="55" rx="8" fill="#1e293b"/>
+<text x="500" y="523" font-size="17">U5 — DRV8833</text>
+
+<text x="500" y="580" font-size="18">Custom PCB</text>
+<text x="500" y="600" font-size="12">SW1 — Main power switch</text>
+
+<rect x="30" y="380" width="200" height="75" rx="10" fill="#334155"/>
+<text x="130" y="408" font-size="17">Front Left</text>
+<text x="130" y="432" font-size="14">DC geared motor</text>
+<path d="M230 410 H400" stroke="#f59e0b" stroke-width="3"/>
+<path d="M230 424 H400" stroke="#60a5fa" stroke-width="3"/>
+<text x="320" y="400" font-size="14">J2</text>
+
+<rect x="770" y="380" width="200" height="75" rx="10" fill="#334155"/>
+<text x="870" y="408" font-size="17">Front Right</text>
+<text x="870" y="432" font-size="14">DC geared motor</text>
+<path d="M600 410 H770" stroke="#f59e0b" stroke-width="3"/>
+<path d="M600 424 H770" stroke="#60a5fa" stroke-width="3"/>
+<text x="680" y="400" font-size="14">J3</text>
+
+<rect x="30" y="480" width="200" height="75" rx="10" fill="#334155"/>
+<text x="130" y="508" font-size="17">Rear Left</text>
+<text x="130" y="532" font-size="14">DC geared motor</text>
+<path d="M230 510 H400" stroke="#f59e0b" stroke-width="3"/>
+<path d="M230 524 H400" stroke="#60a5fa" stroke-width="3"/>
+<text x="320" y="500" font-size="14">J4</text>
+
+<rect x="770" y="480" width="200" height="75" rx="10" fill="#334155"/>
+<text x="870" y="508" font-size="17">Rear Right</text>
+<text x="870" y="532" font-size="14">DC geared motor</text>
+<path d="M600 510 H770" stroke="#f59e0b" stroke-width="3"/>
+<path d="M600 524 H770" stroke="#60a5fa" stroke-width="3"/>
+<text x="680" y="500" font-size="14">J5</text>
+
+<text x="500" y="650" font-size="14" fill="#94a3b8">Verify motor direction during physical testing.</text>
+<text x="500" y="675" font-size="12" fill="#94a3b8">Functional wiring overview — not a physical PCB layout</text>
+</g></svg>

@@ -10,3 +10,7 @@
 # Firmware build files
 firmware/.pio/
 firmware/.vscode/
+
+# FreeCAD backups
+*.FCBak
+*.backup-*.FCStd

@@ -1,0 +1,18 @@
+ERC report (2026-12-19T20:15:01, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'DRV8833PWP' doesn't match copy in library 'Driver_Motor'
+    ; warning
+    @(215.90 mm, 140.97 mm): Symbol U1 [DRV8833PWP]
+[lib_symbol_mismatch]: Symbol 'DRV8833PWP' doesn't match copy in library 'Driver_Motor'
+    ; warning
+    @(384.81 mm, 342.90 mm): Symbol U5 [DRV8833PWP]
+
+ ** ERC messages: 2  Errors 0  Warnings 2
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

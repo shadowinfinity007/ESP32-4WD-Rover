@@ -70,6 +70,19 @@ I used chatgpt freeplan mainly for educational assistance and selecting componen
 ### Electronics Assembly
 
 ![Electronics](docs/images/Electronics.png)
+## Mechanical Design
+
+The rover chassis and mounting components were
+designed using FreeCAD.
+
+### Final Assembly
+
+![Final Assembly](docs/images/Final.png)
+
+### Exploded View
+
+![Exploded View](docs/images/Exploded-Final.png)
+
 
 - [Bill of Materials](BOM.csv) — Component list,
   quantities, pricing and purchase links.

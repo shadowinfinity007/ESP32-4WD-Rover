@@ -63,6 +63,10 @@ unsigned long lastRamp=0;
 unsigned long zeroL=0;
 unsigned long zeroR=0;
 const int waitTime=100;
+const int timeout=500;
+unsigned long lastCmd=0;
+bool enabled=false;
+bool fault=false;
 int ramp(int cur,int target){
     if(cur<target){
         return min(cur+steps,target);
@@ -93,6 +97,17 @@ void updateRamp(){
         curR=safeRamp(curR,right,zeroR);
     }
 }
+void stop(){
+    digitalWrite(en,LOW);
+    enabled=false;
+    left=0;
+    right=0;
+    curL=0;
+    curR=0;
+    move(0,0);
+    zeroL=millis();
+    zeroR=millis();
+}
 void control(char cmd){
     switch(cmd){
         case 'F':
@@ -112,10 +127,41 @@ void control(char cmd){
         right=-spd;
         break;
         case 'S':
-        left=0;
-        right=0;
-        break;
+        default:
+       stop();
+       while(bt.available()){
+        bt.read();
     }
+    break;
+   }
+}
+
+void checkLink(){
+    if(enabled){
+        if(!bt.hasClient() || millis()-lastCmd>=timeout){
+            stop();
+            while(bt.available()){
+                bt.read();
+            }
+        }
+    }
+}
+void checkFault(){
+    if(enabled && digitalRead(flt)==LOW){
+        fault=true;
+        stop();
+        Serial.println("Motor Fault");
+    }
+}
+void enableMotors(){
+    if(fault || enabled || !bt.hasClient()){
+        return;
+    }
+    move(0,0);
+    digitalWrite(en,HIGH);
+    delay(2);
+    enabled=true;
+    checkFault();
 }
 void setup(){
  
@@ -130,9 +176,31 @@ else{
 }
 }
 void loop(){
+    checkFault();
+    checkLink();
+    if(!bt.hasClient() || fault){
+        while(bt.available()){
+            bt.read();
+        }
+        return;
+    }
     if(bt.available()){
         char cmd=bt.read();
-        control(cmd);
-        Serial.println(cmd);
+     if(cmd!='\n' && cmd!='\r'){
+            control(cmd);
+
+            if(cmd=='F'||cmd=='B'||cmd=='L'||cmd=='R'){
+                lastCmd=millis();
+                enableMotors();
+            }
+        }
+    }
+
+    checkFault();
+    checkLink();
+
+    if(enabled && !fault){
+        updateRamp();
+        move(curL,curR);
     }
 }

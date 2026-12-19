@@ -15,27 +15,27 @@ drivers
 
 ## Key Features & Hardware
 
-- **Microcontroller:** ESP32 WROOM 32D with
+I) **Microcontroller:** ESP32 WROOM 32D with
   Bluetooth connectivity for wireless control
 
-- **motor Drivers:** two DRV8833 dual H bridge
+II) **motor Drivers:** two DRV8833 dual H bridge
   motor drivers controlling four DC motors
 
-- **Power management:** Four AA NiMH batteries,
+III) **Power management:** Four AA NiMH batteries,
   a 3.3V voltage regulator reverse polarity
   protection and a 3A fuse
 
-- **usb Interface:** USB C connector and CH340C
+IV)**usb Interface:** USB C connector and CH340C
   USB to UART converter for programming.
 
-- **Custom PCB:** Designed in KiCad with dedicated
+ V)**Custom PCB:** Designed in KiCad with dedicated
   motor power traces and ground copper pours
 
-- **Mechanical Design:** Custom 3D-printable
+  VI)**Mechanical Design:** Custom 3D-printable
   chassis, battery tray and mounting components
   designed in FreeCAD
 
-- **Safety Features:** Communication timeout,
+VII)**Safety Features:** Communication timeout,
   motor fault detection, gradual acceleration
   and direction reversal protection
   ### Circuit Schematic

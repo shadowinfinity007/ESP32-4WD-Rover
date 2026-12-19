@@ -3,7 +3,7 @@ title: "ESP32 4WD Rover"
 github: "https://github.com/shadowinfinity007/ESP32-4WD-Rover"
 description: "Im building a bluetooth controlled 4 wheel drive car using an ESP32 and a custom PCB using KiCAD.\nThis is my first hardware project and i want to gain practical experience in electronics."
 created_at: "2026-12-16"
-total_time: "13h 6m"
+total_time: "15h 42m"
 ---
 
 # December 16, 2026: Made the initial Schematic design
@@ -60,3 +60,22 @@ from 139 errors to 0 ive been watching PCB editor tutorial all day until i start
 biggest days so far also soo much work comming in the next few days.
 
 **Total time spent: 4h 48m**
+
+# December 19, 2026: Morning session ig
+<!-- fabricate:entry 6892 -->
+
+Today i continued improving the PCB on the engineering review done my chatgpt and im only using it for the review im fixing it myself:
+-i increase width of 32 motor related traces from 0.25mm to 0.40mm
+-improved the ground connections by adding stitching vias.
+-created custom footprint libraries for the ESP32 module and USB-C connector
+-Corrected the ESP32 antenna keepout in the custom footprint.
+-also ive a slow and low availability of internet so i compared between arduino CLI and platformIO
+-and configured it in vs code
+![](https://fabricate.hackclub-assets.com/5b44e78365989c512857fda61915220cb18f4743c0519997f1235f1f77760c79/image-png/Screenshot%202026-12-19%20103158.png)
+this is dumb me using iostream instead of Aduino.h
+![](https://fabricate.hackclub-assets.com/1d740518449d23c115907ab8275c640bad5dd64cf1d00ddd09dae4281e9c6699/image-png/image.png)
+im proud!!
+![](https://fabricate.hackclub-assets.com/0d8218c44f9d117e0a43147a057d4dc943d033fb9bb6872705f35326f0c1187f/image-png/Screenshot%20from%202026-12-19%2010-50-44.png)
+AHHH what a beauty!!
+
+**Total time spent: 2h 36m**

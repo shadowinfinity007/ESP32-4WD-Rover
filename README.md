@@ -108,5 +108,5 @@ designed using FreeCAD.
 these are the planned assembly steps and i havent
 physically built or tested the rover yet
 
-- [Bill of Materials](BOM.csv) — Component list,
+- [Bill of Materials](BOM/BOM.csv) — Component list,
   quantities, pricing and purchase links.

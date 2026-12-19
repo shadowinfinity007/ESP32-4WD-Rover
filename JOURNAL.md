@@ -3,7 +3,7 @@ title: "ESP32 4WD Rover"
 github: "https://github.com/shadowinfinity007/ESP32-4WD-Rover"
 description: "Im building a bluetooth controlled 4 wheel drive car using an ESP32 and a custom PCB using KiCAD.\nThis is my first hardware project and i want to gain practical experience in electronics."
 created_at: "2026-12-16"
-total_time: "15h 42m"
+total_time: "22h 30m"
 ---
 
 # December 16, 2026: Made the initial Schematic design
@@ -79,3 +79,28 @@ im proud!!
 AHHH what a beauty!!
 
 **Total time spent: 2h 36m**
+
+# December 19, 2026 (entry 2): Last day ig
+<!-- fabricate:entry 6920 -->
+
+Today was the longest day soo far the project is nearly complete only the BOM is left i didnt commit much today because i was busy building the 3D model afternoon.
+although i commmitted things at morning(firmware).
+today i had 4 ,
+session 1(already journaled)
+i mean i completed the firmware after that i used chatgpt to gimme suggestion i know how to write the code its my first time designing a car like this so i thought i would make mistakes although i designed lot of firmware for my state level school competetions
+session 2
+in this session i did the 3d modelling i used pythion scripts which i always use and its most simple for me my 5 compenents step file was missing so i mannualy downloaded and integrated it.i captured many screeenshots and made printable STL files
+session 3
+then i did a last final verification of all things tested everythin perfectly fine
+drc,erc everythin.also created wiring diagrams chatgpt helped to make that image i was cool and my token was over i have the free plan anyway.
+session 4
+ive talked with theduckoverlord is slack he suggested organizing my repo so i did that and pushed now the BOM and readme is remaing to overall i worked for nearly 7 hours combined
+![](https://fabricate.hackclub-assets.com/ac1af0aab1735dbbc2ba5bb534d918af8e95eaf28ad96467fe7a1d6676a06cd0/image-png/Screenshot%202026-12-19%20175528.png)
+![](https://fabricate.hackclub-assets.com/455cbee124209535e12330261ec138e489ee77e85de4212b8c26ef0a4f09494f/image-png/Screenshot%202026-12-19%20175655.png)
+![](https://fabricate.hackclub-assets.com/7d87ff0c991b188710ef383942e7c3bacd9a2cb165b8f8dee8580c30ab4eee59/image-png/Screenshot%202026-12-19%20180740.png)
+![](https://fabricate.hackclub-assets.com/6727a516577a0e68bfb3e38f3a29bc5c004d041bcb0afcefbc01bba77df8e1a4/image-png/Screenshot%202026-12-19%20183355.png)
+![](https://fabricate.hackclub-assets.com/c1053d534b7a2d4598bcec240a0075c9270b5bd9dc333e16d88c0f3b993126e9/image-png/Screenshot%202026-12-19%20194846.png)
+![](https://fabricate.hackclub-assets.com/ee0bd0f1b2aed3f6bb0e7b1f5710ed42f0fe5cdd526c9626b0f2345e5d75423e/image-png/Screenshot%202026-12-19%20194741.png)
+![](https://fabricate.hackclub-assets.com/7924e32796d1883e9c85ebd1c59d1f924138647ed87fdccb8c29d0f4b100902a/image-png/Screenshot%202026-12-19%20194315.png)
+
+**Total time spent: 6h 48m**
